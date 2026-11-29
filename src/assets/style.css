@@ -8,8 +8,8 @@
   --text-h: #08060d;
   --inverse-text: #e2e2e2;
   --bg: #60883E;
-  --border: #e5e4e7;
-  --accent: #75343B;
+  --border: #304914;
+  --accent: #491414;
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
@@ -32,12 +32,16 @@
   }
 }
 
-body {
+html, body {
+  height: 100vh;
   margin: 0;
-  background: var(--bg);
+  background-attachment: fixed;
+  background-image: url("/brocade.png");
+  background-size: cover;
 }
 
 header {
+  display: flex;
   background: var(--accent);
   color: var(--inverse-text);
 }
@@ -46,8 +50,31 @@ nav {
   align-self: flex-end;
 }
 
-h1,
-h2 {
+.container {
+  flex: 1;
+  padding-bottom: 3rem;
+  background: var(--bg);
+}
+
+main {
+  flex: 1;
+  padding: 1rem;
+  min-height: 100vh;
+  color: black;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  padding: 20px;
+  color: black;
+  place-content: center;
+}
+
+h1 {
+  flex: 1;
   font-family: var(--heading);
   font-weight: 400;
   font-style: normal;
@@ -55,8 +82,8 @@ h2 {
 }
 
 h1 {
-  font-size: 36px;
-  margin: 12px 0;
+  font-size: 64px;
+  margin: 20px 0;
   color: var(--inverse-text);
   @media (max-width: 1024px) {
     font-size: 36px;
@@ -95,18 +122,15 @@ code {
   text-align: center;
   border-inline: 1px solid var(--border);
   min-height: 100svh;
+  flex: 1;
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
+  padding-bottom: 3rem;
 }
 
-#center {
-  display: flex;
-  flex-direction: column;
+.center {
   gap: 25px;
-  place-content: center;
-  place-items: center;
-  flex-grow: 1;
 
   @media (max-width: 1024px) {
     padding: 32px 20px 24px;
