@@ -2,7 +2,7 @@ import './assets/style.css'
 import { header, footer } from './nav.js'
 
 document.querySelector('#app').innerHTML = `
-  <div class="flex flex-col gap-6 container">
+  <div class="flex flex-col container">
     ${header}
 
     <main class="flex flex-col md:flex-row gap-4">

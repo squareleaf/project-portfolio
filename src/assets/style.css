@@ -31,9 +31,7 @@
     font-size: 16px;
   }
 }
-
-html, body {
-  height: 100vh;
+ body {
   margin: 0;
   background-attachment: fixed;
   background-image: url("/brocade.png");
@@ -54,20 +52,17 @@ nav {
   flex: 1;
   padding-bottom: 3rem;
   background: var(--bg);
+  min-height: 100vh;
+  flex-direction: column;
 }
 
 main {
   flex: 1;
   padding: 1rem;
-  min-height: 100vh;
   color: black;
 }
 
 footer {
-  position: fixed;
-  bottom: 0;
-  right: 0;
-  left: 0;
   padding: 20px;
   color: black;
   place-content: center;
@@ -85,6 +80,7 @@ h1 {
   font-size: 64px;
   margin: 20px 0;
   color: var(--inverse-text);
+
   @media (max-width: 1024px) {
     font-size: 36px;
     margin: 20px 0;
@@ -95,6 +91,7 @@ h2 {
   font-size: 24px;
   line-height: 118%;
   margin: 0 0 8px;
+
   @media (max-width: 1024px) {
     font-size: 20px;
   }
@@ -102,6 +99,14 @@ h2 {
 
 p {
   margin: 0;
+}
+
+li {
+  list-style-type: none;
+  text-align: left;
+  background: rgba(226, 226, 226, 0.3);
+  margin: 20px;
+  padding: 10px 20px;
 }
 
 code {
@@ -126,7 +131,10 @@ code {
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
-  padding-bottom: 3rem;
+}
+
+.quote {
+  font-family: var(--heading);
 }
 
 .center {
@@ -136,4 +144,9 @@ code {
     padding: 32px 20px 24px;
     gap: 18px;
   }
+}
+
+.disclaimer {
+  width: 75%;
+  margin: 0 auto;
 }
