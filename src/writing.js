@@ -8,6 +8,7 @@ import petpourriTalking from "./assets/writing/petpourri_talking.pdf";
 import petpourriVolunteer from "./assets/writing/petpourri_volunteer.pdf";
 import petpourriGuardians from "./assets/writing/petpourri_guardians.pdf";
 import matureAgingPet from "./assets/writing/mature_agingpet.pdf";
+import technicalIntegration from "./assets/writing/technical_integration.pdf";
 
 document.querySelector('#app').innerHTML = `
   <div class="flex flex-col container">
@@ -16,6 +17,12 @@ document.querySelector('#app').innerHTML = `
     <main class="flex flex-col md:flex-row gap-4">
       <div class="flex-[2_1_60%] p-4">
         <div class="flex flex-col gap-2">
+          <div class="flex-1 p-2 text-left font-bold">
+            Technical code documentation 
+            <ul class="font-semibold">
+              <li class="rounded-2xl"><a href=${technicalIntegration} target="_blank" rel="noopener noreferrer">Explainer document about API integration</a></li>
+            </ul>
+          </div>
           <div class="flex-1 p-2 text-left font-bold">
             Help desk article for Build by Zendesk Apps
             <ul class="font-semibold">
